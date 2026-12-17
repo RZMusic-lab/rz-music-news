@@ -2,6 +2,19 @@
  {
   "date": "2026-12-16",
   "title": [
+   "Baby Audio opens a free public beta of BA-Connect, a modular synth-building plug-in",
+   "Baby Audio 开放模块化合成器插件 BA-Connect 免费公测"
+  ],
+  "summary": [
+   "Bedroom Producers Blog reported on December 16 that Baby Audio has opened a free public beta of BA-Connect, software for building synthesizers by linking 51 modules with on-screen patch cables. It runs standalone or as a plug-in on macOS and Windows. The official release is set for February 23, 2027, at $129.",
+   "据 Bedroom Producers Blog 12月16日报道，Baby Audio 开放了 BA-Connect 的免费公测。用户可以在屏幕上拖动连接线，把51个模块搭成自己的合成器；软件可以独立运行，也可以作为插件使用，支持 macOS 和 Windows。正式版定于2027年2月23日发布，售价129美元。"
+  ],
+  "publisher": "Bedroom Producers Blog",
+  "url": "https://bedroomproducersblog.com/2026/12/16/baby-audio-ba-connect/"
+ },
+ {
+  "date": "2026-12-16",
+  "title": [
    "Country singer Kip Moore says he is recording his first full-length live album",
    "乡村歌手 Kip Moore 宣布将推出首张完整现场专辑"
   ],
@@ -76,18 +89,5 @@
   ],
   "publisher": "Rolling Stone India",
   "url": "https://rollingstoneindia.com/orchestral-qawwali-project-tour-indian-western-classical-sunidhi-chauhan"
- },
- {
-  "date": "2026-12-11",
-  "title": [
-   "Echoes radio program marks 50 years of Jean-Michel Jarre’s Oxygène with a mini-documentary",
-   "Echoes 电台节目推出迷你纪录片，纪念 Jarre《Oxygène》50周年"
-  ],
-  "summary": [
-   "Synthtopia reported on December 11 that the Echoes radio program has made a mini-documentary for the 50th anniversary of Jean-Michel Jarre’s album Oxygène, released on December 5, 1976. It uses about six interviews with Jarre recorded over 35 years, with comments from Suzanne Ciani, Steve Roach, Moby and others.",
-   "据 Synthtopia 12月11日报道，电台节目 Echoes 为 Jean-Michel Jarre 1976年12月5日发行的专辑《Oxygène》制作了50周年迷你纪录片。片子取材于35年间对 Jarre 的约六次采访，回顾专辑的诞生过程，Suzanne Ciani、Steve Roach、Moby 等人参与评述。"
-  ],
-  "publisher": "Synthtopia",
-  "url": "https://www.synthtopia.com/content/2026/12/11/echoes-jean-michel-jarre-oxygene-50th-documentary/"
  }
 ]
