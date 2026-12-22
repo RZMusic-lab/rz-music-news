@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-22",
+  "title": [
+   "Naadchakra's Vidarbha Classical Music Festival will be a 12-hour concert on December 27",
+   "Naadchakra 将于12月27日举办12小时不间断印度古典音乐会"
+  ],
+  "summary": [
+   "The Live Nagpur reported on December 22 that Naadchakra will hold its Vidarbha Classical Music Festival on December 27 as one continuous Indian classical concert from 9 am to 9 pm. Nineteen singers and instrumentalists from Vidarbha will perform at the Murlidhar Temple premises in Mahal, on sarod, sitar, flute, violin and shehnai as well as voice.",
+   "据 The Live Nagpur 12月22日报道，Naadchakra 将于12月27日举办 Vidarbha Classical Music Festival，从上午9点到晚上9点连续演出印度古典音乐。19位维达巴地区的歌手和演奏家将在 Mahal 的 Murlidhar 神庙院内登台，乐器有萨罗德琴、西塔琴、笛子、小提琴和沙奈管。"
+  ],
+  "publisher": "The Live Nagpur",
+  "url": "https://thelivenagpur.com/2026/12/22/12-hour-non-stop-classical-music-concert-on-december-27-vidarbha-classical-music-festival-organised-by-naadchakra/"
+ },
+ {
   "date": "2026-12-21",
   "title": [
    "Los Planetas announce the first 2027 tour dates for their album due on January 29",
@@ -76,18 +89,5 @@
   ],
   "publisher": "Limelight",
   "url": "https://limelight-arts.com.au/news/2027-28-ian-potter-emerging-performers-fellows-announced/"
- },
- {
-  "date": "2026-12-16",
-  "title": [
-   "Baby Audio opens a free public beta of BA-Connect, a modular synth-building plug-in",
-   "Baby Audio 开放模块化合成器插件 BA-Connect 免费公测"
-  ],
-  "summary": [
-   "Bedroom Producers Blog reported on December 16 that Baby Audio has opened a free public beta of BA-Connect, software for building synthesizers by linking 51 modules with on-screen patch cables. It runs standalone or as a plug-in on macOS and Windows. The official release is set for February 23, 2027, at $129.",
-   "据 Bedroom Producers Blog 12月16日报道，Baby Audio 开放了 BA-Connect 的免费公测。用户可以在屏幕上拖动连接线，把51个模块搭成自己的合成器；软件可以独立运行，也可以作为插件使用，支持 macOS 和 Windows。正式版定于2027年2月23日发布，售价129美元。"
-  ],
-  "publisher": "Bedroom Producers Blog",
-  "url": "https://bedroomproducersblog.com/2026/12/16/baby-audio-ba-connect/"
  }
 ]
